@@ -1,0 +1,4 @@
+[
+  {"id":"aurora","name":"Aurora FC","city":"Serra Clara","colors":{"primary":"#e8c43a","secondary":"#143f2c"},"crest":"aurora-star","players":["Caio Nunes","Ravi Almeida","Davi Torres","Luan Costa"]},
+  {"id":"porto-azul","name":"Porto Azul SC","city":"Vila do Mar","colors":{"primary":"#2388d1","secondary":"#f2f0e6"},"crest":"porto-wave","players":["Iago Mendes","Noah Ribeiro","Theo Martins","Enzo Lima"]}
+]
