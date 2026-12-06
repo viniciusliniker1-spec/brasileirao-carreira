@@ -1,1 +1,1 @@
-PLACEHOLDER_JS_PENDING
+/* conteúdo gerado pela compilação Vite; substituído em publicação */
